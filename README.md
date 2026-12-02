@@ -24,6 +24,7 @@ Each guide walks through installation, configuration, and first run — so you c
 | **Copilot CLI** | GitHub Copilot in the terminal with agent mode.                             | [Guide](./docs/copilot_cli.md) |
 | **Crush**       | Terminal coding agent with LSP and MCP support.                             | [Guide](./docs/crush.md)       |
 | **[Cursor](https://www.cursor.com/)** | AI-native code editor built on VS Code.                      | [Guide](./docs/cursor.md)      |
+| **[Ekko Studio](https://ekkostudio.xyz)** | Run the official MiMo Code CLI as a Studio Agent through an independent community adapter. | [Guide](./docs/ekko_studio.md) |
 | **Hermes**      | Self-improving agent by Nous Research.                                       | [Guide](./docs/hermes.md)      |
 | **Kilo Code**   | AI coding assistant CLI and editor extension.                               | [Guide](./docs/kilo_code.md)   |
 | **LobeHub**     | AI agent operations platform — 7x24 agent scheduling.                      | [Guide](./docs/lobehub.md)     |
