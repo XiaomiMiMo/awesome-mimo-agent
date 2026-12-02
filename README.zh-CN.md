@@ -24,6 +24,7 @@
 | **Copilot CLI** | GitHub Copilot 终端版，支持 Agent 模式。                              | [指南](./docs/copilot_cli.zh-CN.md)    |
 | **Crush**       | 终端编程 Agent，支持 LSP 和 MCP。                                     | [指南](./docs/crush.zh-CN.md)          |
 | **[Cursor](https://www.cursor.com/)** | 基于 VS Code 的 AI 原生代码编辑器。                       | [指南](./docs/cursor.zh-CN.md)         |
+| **[Ekko Studio](https://ekkostudio.xyz)** | 通过独立社区适配器，把官方 MiMo Code CLI 接入 Studio Agent。 | [指南](./docs/ekko_studio.zh-CN.md) |
 | **Hermes**      | Nous Research 的自我改进 Agent。                                       | [指南](./docs/hermes.zh-CN.md)         |
 | **Kilo Code**   | AI 编程助手 CLI 和编辑器扩展。                                        | [指南](./docs/kilo_code.zh-CN.md)      |
 | **LobeHub**     | AI Agent 运营平台，7x24 自动调度。                                    | [指南](./docs/lobehub.zh-CN.md)        |
